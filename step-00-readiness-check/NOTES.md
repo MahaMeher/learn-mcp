@@ -25,7 +25,7 @@ All seven checks passed on the first attempt, so no book sections needed a secon
 
 ## What I Demonstrated
 
-These are the concepts I explained correctly during the checks, in my own words.
+These are the concepts I explained correctly during the checks, in my own words. NO additional readings just revised my concepts.
 
 ### 1. Git and GitHub
 - GitHub Desktop is installed and signed in, and I can see the **Changes**, **History** and **Push origin** controls.

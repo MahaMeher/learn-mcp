@@ -1,0 +1,4 @@
+# Step 3 has no secrets yet — this file is a placeholder.
+# Your notes live in a Cloudflare Workers KV namespace bound as NOTES in wrangler.toml.
+# When you add Better Auth (step 4) and Neon (step 5), copy this to .dev.vars
+# and fill in real values. Never commit .dev.vars (it is git-ignored).

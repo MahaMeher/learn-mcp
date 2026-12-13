@@ -1,0 +1,9 @@
+# KV namespace placeholders — fill these in by hand.
+
+# Step 1: run `wrangler kv namespace create NOTES` from inside step-02-tool-design/
+# to create a namespace and get its ids, then paste them here:
+#   id = "<production-id>"
+#   preview_id = "<preview-id>"
+
+# You also need a local `.dev.vars` (never committed):
+#   # nothing required yet — KV works locally through wrangler dev

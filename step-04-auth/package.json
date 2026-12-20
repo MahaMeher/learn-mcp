@@ -1,0 +1,33 @@
+{
+  "name": "learn-mcp-step-04",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Step 04: Adding Authorization with Better Auth and D1",
+  "main": "index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "typecheck": "wrangler types && tsc --noEmit"
+  },
+  "dependencies": {
+    "@better-auth/cimd": "1.7.30",
+    "@better-auth/mcp": "1.7.30",
+    "@modelcontextprotocol/server": "2.4.0",
+    "agents": "0.35.1",
+    "better-auth": "1.7.30",
+    "kysely": "^0.28.0",
+    "kysely-d1": "^0.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.10.4",
+    "@types/node": "^22.0.0",
+    "auth": "1.7.30",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  }
+}

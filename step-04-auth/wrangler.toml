@@ -1,0 +1,21 @@
+name = "learn-mcp-step-04"
+main = "index.ts"
+compatibility_date = "2026-12-13"
+compatibility_flags = []
+
+[vars]
+BETTER_AUTH_URL = "https://learn-mcp-step-04.learningmcp.workers.dev"
+
+[[kv_namespaces]]
+binding = "NOTES"
+id = "b3081b7715a749969ad55a2bffa9d569"
+preview_id = "d318c11a934446638b92934e91dc0374"
+
+[[d1_databases]]
+binding = "AUTH_DB"
+database_name = "learn-mcp-step-04-auth"
+database_id = "bc8cd47b-9e32-45ed-b94e-1f3594c0a036"
+migrations_dir = "migrations"
+
+[observability]
+enabled = true

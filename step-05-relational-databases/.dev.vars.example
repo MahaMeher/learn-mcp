@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local development (never commit .dev.vars)
+# Generate with: openssl rand -hex 32
+BETTER_AUTH_SECRET="local-dev-secret-change-me-0123456789"
+DATABASE_URL="postgresql://"

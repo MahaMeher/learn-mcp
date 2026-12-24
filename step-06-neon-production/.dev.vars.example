@@ -1,0 +1,10 @@
+# Copy to .dev.vars for local development (never commit .dev.vars)
+BETTER_AUTH_SECRET="local-dev-secret-change-me-0123456789"
+BETTER_AUTH_URL="http://127.0.0.1:8787"
+
+# Owner URL for running migrations & seeds ONLY (steps 5-6 dev branch)
+DATABASE_URL="postgresql://user:password@localhost:5432/dbname"
+
+# Least-privilege connector role (stockroom_app, NOBYPASSRLS) used by Worker & Hyperdrive local dev
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE="postgresql://stockroom_app:password@localhost:5432/dbname"
+APP_DATABASE_URL="postgresql://stockroom_app:password@localhost:5432/dbname"

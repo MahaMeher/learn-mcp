@@ -1,0 +1,24 @@
+name = "learn-mcp-step-06"
+main = "index.ts"
+compatibility_date = "2026-12-17"
+compatibility_flags = []
+
+[vars]
+BETTER_AUTH_URL = "https://learn-mcp-step-06.learningmcp.workers.dev"
+
+[[d1_databases]]
+binding = "AUTH_DB"
+database_name = "learn-mcp-step-06-auth"
+database_id = "3216292a-9c5b-4f13-ac63-17064f6641f2"
+migrations_dir = "migrations"
+
+[observability]
+enabled = true
+
+# Production Hyperdrive binding (create with --caching-disabled=true using the least-privilege stockroom_app role):
+#   npx wrangler hyperdrive create learn-mcp-step-06-db --connection-string="postgresql://stockroom_app:<PASS>@<NEON_HOST>/<DB>?sslmode=require" --caching-disabled=true --binding=HYPERDRIVE --update-config
+#
+# Wrangler will append:
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "10eca2600a89414b9f7996813d9d1cbb"

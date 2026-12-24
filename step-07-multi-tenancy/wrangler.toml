@@ -1,0 +1,33 @@
+name = "learn-mcp-step-07"
+main = "index.ts"
+compatibility_date = "2026-12-20"
+compatibility_flags = []
+
+[vars]
+BETTER_AUTH_URL = "https://learn-mcp-step-07.learningmcp.workers.dev"
+
+[[d1_databases]]
+binding = "AUTH_DB"
+database_name = "learn-mcp-step-07-auth"
+database_id = "a520b12f-e1f2-45f7-a663-265ab2559bfa"
+migrations_dir = "migrations"
+
+[[kv_namespaces]]
+binding = "SETTINGS_KV"
+id = "267667b8a38a44a8a03e9ffdc0778e14"
+preview_id = "f81d8a879b8d484a997413528928c943"
+
+[observability]
+enabled = true
+
+# Optional: comma-separated org IDs routed to the dedicated enterprise Hyperdrive binding:
+# ENTERPRISE_ORG_IDS = "<enterprise-org-id>"
+
+# Shared Hyperdrive binding (create with --caching-disabled=true):
+#   npx wrangler hyperdrive create learn-mcp-step-07-db --connection-string="<APP_DATABASE_URL>" --caching-disabled=true --binding=HYPERDRIVE --update-config
+#
+# Dedicated enterprise Hyperdrive binding (optional):
+#   npx wrangler hyperdrive create learn-mcp-step-07-enterprise --connection-string="<ENTERPRISE_APP_DATABASE_URL>" --caching-disabled=true --binding=ENTERPRISE_HYPERDRIVE --update-config
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "4ad3c3cfdeb34805b3f66c53c529ced7"

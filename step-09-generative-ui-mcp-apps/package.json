@@ -1,0 +1,49 @@
+{
+  "name": "learn-mcp-step-09",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Step 09: Generative UI with MCP Apps",
+  "main": "index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "build:widgets": "node scripts/build-widgets.mjs",
+    "deploy": "npm run build:widgets && wrangler deploy",
+    "test": "vitest run",
+    "typecheck": "wrangler types && tsc --noEmit",
+    "migrate": "node db/migrate.mjs",
+    "migrate:all": "node db/migrate.mjs --all",
+    "seed": "node db/seed.mjs",
+    "setup-role": "node db/set-app-role-password.mjs",
+    "embed": "node db/embed.mjs",
+    "eval:retrieval": "node evals/run-retrieval.mjs"
+  },
+  "dependencies": {
+    "@better-auth/cimd": "1.7.30",
+    "@better-auth/mcp": "1.7.30",
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/server": "2.4.0",
+    "agents": "0.35.1",
+    "better-auth": "1.7.30",
+    "kysely": "^0.28.0",
+    "kysely-d1": "^0.4.0",
+    "pg": "^8.15.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.10.4",
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.20.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "auth": "1.7.30",
+    "typescript": "^7.0.2",
+    "vite": "^6.2.0",
+    "vite-plugin-singlefile": "^2.2.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.174.0"
+  }
+}

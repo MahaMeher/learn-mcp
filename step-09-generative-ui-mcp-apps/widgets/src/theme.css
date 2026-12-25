@@ -1,0 +1,225 @@
+:root {
+  color-scheme: light dark;
+  --sr-bg: var(--color-background-primary, #ffffff);
+  --sr-surface: var(--color-background-secondary, #f5f7fa);
+  --sr-text: var(--color-text-primary, #111827);
+  --sr-muted: var(--color-text-secondary, #4b5563);
+  --sr-border: var(--color-border-primary, #d1d5db);
+  --sr-accent: var(--color-accent-primary, #2563eb);
+  --sr-accent-text: #ffffff;
+  --sr-ok-bg: #dcfce7;
+  --sr-ok-text: #166534;
+  --sr-warn-bg: #fef3c7;
+  --sr-warn-text: #92400e;
+  --sr-err-bg: #fee2e2;
+  --sr-err-text: #991b1b;
+  --sr-radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sr-bg: var(--color-background-primary, #111827);
+    --sr-surface: var(--color-background-secondary, #1f2937);
+    --sr-text: var(--color-text-primary, #f9fafb);
+    --sr-muted: var(--color-text-secondary, #9ca3af);
+    --sr-border: var(--color-border-primary, #374151);
+    --sr-accent: var(--color-accent-primary, #60a5fa);
+    --sr-accent-text: #0b1220;
+    --sr-ok-bg: #14532d;
+    --sr-ok-text: #bbf7d0;
+    --sr-warn-bg: #78350f;
+    --sr-warn-text: #fde68a;
+    --sr-err-bg: #7f1d1d;
+    --sr-err-text: #fecaca;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--sr-bg);
+  color: var(--sr-text);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.sr-card {
+  background: var(--sr-bg);
+  border: 1px solid var(--sr-border);
+  border-radius: var(--sr-radius);
+  padding: 14px;
+}
+
+.sr-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.sr-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.sr-subtitle {
+  margin: 0;
+  color: var(--sr-muted);
+  font-size: 12px;
+}
+
+.sr-btn {
+  appearance: none;
+  border: 1px solid var(--sr-border);
+  background: var(--sr-surface);
+  color: var(--sr-text);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.sr-btn:focus-visible {
+  outline: 2px solid var(--sr-accent);
+  outline-offset: 2px;
+}
+
+.sr-btn-primary {
+  background: var(--sr-accent);
+  color: var(--sr-accent-text);
+  border-color: var(--sr-accent);
+}
+
+.sr-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.sr-table-wrap {
+  overflow-x: auto;
+}
+
+table.sr-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.sr-table th,
+.sr-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--sr-border);
+}
+
+.sr-table th {
+  font-weight: 600;
+  color: var(--sr-muted);
+  background: var(--sr-surface);
+}
+
+.sr-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sr-badge-completed {
+  background: var(--sr-ok-bg);
+  color: var(--sr-ok-text);
+}
+
+.sr-badge-pending {
+  background: var(--sr-warn-bg);
+  color: var(--sr-warn-text);
+}
+
+.sr-badge-cancelled {
+  background: var(--sr-err-bg);
+  color: var(--sr-err-text);
+}
+
+.sr-alert {
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.sr-alert-ok {
+  background: var(--sr-ok-bg);
+  color: var(--sr-ok-text);
+}
+
+.sr-alert-err {
+  background: var(--sr-err-bg);
+  color: var(--sr-err-text);
+}
+
+.sr-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.sr-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--sr-muted);
+}
+
+.sr-input {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid var(--sr-border);
+  border-radius: 8px;
+  background: var(--sr-bg);
+  color: var(--sr-text);
+  font-size: 13px;
+}
+
+.sr-input:focus-visible {
+  outline: 2px solid var(--sr-accent);
+  outline-offset: 1px;
+}
+
+.sr-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.sr-tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.sr-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  gap: 8px;
+}
+
+.sr-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+}
